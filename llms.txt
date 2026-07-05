@@ -1,0 +1,48 @@
+# Sondajespt — Copiapó
+
+> Geotechnical engineering services in Copiapó, Chile.
+
+## Services
+- [Aislacion Sismica](https://copiapo.sondajespt.com/aislacion-sismica/)
+- [Anclajes](https://copiapo.sondajespt.com/anclajes/)
+- [Calicatas Exploratorias](https://copiapo.sondajespt.com/calicatas-exploratorias/)
+- [Cbr Vial](https://copiapo.sondajespt.com/cbr-vial/)
+- [Cimentaciones](https://copiapo.sondajespt.com/cimentaciones/)
+- [Cimentaciones Superficiales](https://copiapo.sondajespt.com/cimentaciones-superficiales/)
+- [Columnas Grava](https://copiapo.sondajespt.com/columnas-grava/)
+- [Densidad Cono Arena](https://copiapo.sondajespt.com/densidad-cono-arena/)
+- [Ensayo Cpt](https://copiapo.sondajespt.com/ensayo-cpt/)
+- [Ensayo Triaxial](https://copiapo.sondajespt.com/ensayo-triaxial/)
+- [Excavaciones Profundas](https://copiapo.sondajespt.com/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://copiapo.sondajespt.com/excavaciones-subterraneo/)
+- [Exploracion](https://copiapo.sondajespt.com/exploracion/)
+- [Geofisica](https://copiapo.sondajespt.com/geofisica/)
+- [Geotecnia Vial](https://copiapo.sondajespt.com/geotecnia-vial/)
+- [Granulometria](https://copiapo.sondajespt.com/granulometria/)
+- [Laboratorio In Situ](https://copiapo.sondajespt.com/laboratorio-in-situ/)
+- [Laboratorio Lab](https://copiapo.sondajespt.com/laboratorio-lab/)
+- [Licuefaccion](https://copiapo.sondajespt.com/licuefaccion/)
+- [Limites Atterberg](https://copiapo.sondajespt.com/limites-atterberg/)
+- [Losa De Cimentacion](https://copiapo.sondajespt.com/losa-de-cimentacion/)
+- [Masw Vs30](https://copiapo.sondajespt.com/masw-vs30/)
+- [Mejoramiento](https://copiapo.sondajespt.com/mejoramiento/)
+- [Microzonificacion Sismica](https://copiapo.sondajespt.com/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://copiapo.sondajespt.com/monitoreo-excavaciones/)
+- [Muros Contencion](https://copiapo.sondajespt.com/muros-contencion/)
+- [Pavimento Flexible](https://copiapo.sondajespt.com/pavimento-flexible/)
+- [Pavimento Rigido](https://copiapo.sondajespt.com/pavimento-rigido/)
+- [Permeabilidad Campo](https://copiapo.sondajespt.com/permeabilidad-campo/)
+- [Pilotes](https://copiapo.sondajespt.com/pilotes/)
+- [Placa De Carga](https://copiapo.sondajespt.com/placa-de-carga/)
+- [Sismica](https://copiapo.sondajespt.com/sismica/)
+- [Sondaje Spt](https://copiapo.sondajespt.com/sondaje-spt/)
+- [Taludes](https://copiapo.sondajespt.com/taludes/)
+- [Tomografia Sismica](https://copiapo.sondajespt.com/tomografia-sismica/)
+- [Tuneles Suelo Blando](https://copiapo.sondajespt.com/tuneles-suelo-blando/)
+
+## Contact
+- Website: https://copiapo.sondajespt.com/
+
+## About
+This site provides geotechnical engineering services in Copiapó, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
